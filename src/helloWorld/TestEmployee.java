@@ -8,6 +8,7 @@ public class TestEmployee {
 		int Awhole=Alex.calculatePay(1000,200);
 		int Lwhole =Lynda.calculatePay(2000,200);
 		System.out.println("whole amount is "+(Awhole+ Lwhole));
+		System.out.println("whole amount is add ")
 		
 
 	}
